@@ -1,0 +1,11 @@
+Number,Name,ThermalInertia,Source
+1,Ceres,15,Delbo2007
+4,Vesta,30,Delbo2007
+8,Flora,20,Delbo2007
+433,Eros,150,Mueller2007
+1862,Apollo,200,Delbo2007
+101955,Bennu,310,Emery2014
+162173,Ryugu,300,Wada2018
+25143,Itokawa,750,Mueller2005
+2100,Ra-Shalom,900,Delbo2007
+1566,Icarus,700,Harris2016

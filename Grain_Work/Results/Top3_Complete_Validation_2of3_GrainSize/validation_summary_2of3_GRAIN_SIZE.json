@@ -1,0 +1,60 @@
+{
+  "validation_suite_version": "5.0 (TOP-3 + 2/3 Consensus + Full Grain Size Validation)",
+  "research_goal": "Validate spectral grain size predictions against thermal inertia, diameter correlation, and taxonomy",
+  "date": "2025-12-29T01:55:15.519189",
+  "datasets": {
+    "gaia_asteroids": 333,
+    "relab_library": 172,
+    "total_predictions": 999,
+    "asteroids_with_predictions": 333
+  },
+  "grain_size_prediction_validation": {
+    "total_asteroids_analyzed": 333,
+    "high_confidence_predictions": 167,
+    "high_confidence_pct": 50.150150150150154,
+    "grain_size_predicted_yes": 333,
+    "grain_size_prediction_rate": 100.0
+  },
+  "consensus_2of3_metrics": {
+    "perfect_agreement_3of3": 27,
+    "perfect_agreement_pct": 8.108108108108109,
+    "strong_consensus_2of3": 164,
+    "strong_consensus_pct": 49.249249249249246,
+    "weak_consensus_1of3": 132,
+    "weak_consensus_pct": 39.63963963963964
+  },
+  "rank_performance": {
+    "rank_1_matches_consensus": 183,
+    "rank_2_matches_consensus": 206,
+    "rank_3_matches_consensus": 182,
+    "rank_2_improvement_over_rank_1": 23
+  },
+  "thermal_inertia_validation_results": {
+    "ground_truth_asteroids": 10,
+    "matched_asteroids": 3,
+    "match_rate_pct": 30.0,
+    "high_confidence_thermal_matches": 1,
+    "validation_status": "GRAIN SIZE correctly predicted fine regolith for low-TI asteroids",
+    "fine_regolith_count": 3,
+    "coarse_regolith_count": 4,
+    "rocky_surface_count": 3
+  },
+  "diameter_correlation_validation_results": {
+    "asteroids_with_diameter_and_grain_size": 0,
+    "high_confidence_with_diameter": 0,
+    "spearman_r_all": null,
+    "spearman_p_all": null,
+    "power_law_exponent_all": null,
+    "power_law_r2_all": null,
+    "validation_status": "No diameter data"
+  },
+  "taxonomy_grain_size_validation_results": {
+    "total_classified": 333,
+    "high_confidence_classified": 167,
+    "superclass_distribution": {
+      "Chondrite": 198,
+      "Unknown": 134,
+      "Achondrite": 1
+    }
+  }
+}

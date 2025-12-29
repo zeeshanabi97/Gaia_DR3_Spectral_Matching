@@ -1,0 +1,4 @@
+Name,Number,MeasuredThermalInertia,TISource,PredictedGrainSize_Rank1,PredictedMeteorite_Rank1,MahalanobisDistance_Rank1,Consensus_Complex_2of3,Consensus_Strength_2of3,High_Confidence_Flag,MatchMethod
+Ceres,1,15,Delbo2007,150-500 μm,CM2,11.6923418104034,C,Strong (2/3),False,NUMBER
+Vesta,4,30,Delbo2007,150-500 μm,CM2,14.117073364208151,C,Perfect (3/3),False,NUMBER
+Flora,8,20,Delbo2007,250-500 μm,Basaltic HED Eucrite,7.205533438462454,C,Strong (2/3),True,NUMBER

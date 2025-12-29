@@ -1,0 +1,30 @@
+{
+  "validation_suite_version": "1.2 (Fixed Meteorite Filter)",
+  "date": "2025-12-29T02:20:37.649380",
+  "datasets": {
+    "gaia_asteroids": 333,
+    "relab_library": 158,
+    "total_predictions": 333
+  },
+  "thermal_inertia_validation": {
+    "ground_truth_size": 21,
+    "matched_asteroids": 7,
+    "fine_regolith": 9,
+    "coarse_regolith": 6,
+    "rocky_surface": 6
+  },
+  "diameter_correlation": {
+    "asteroids_with_diameter": 333,
+    "spearman_r": 0.11877682464903613,
+    "spearman_p": 0.03752396472330478,
+    "power_law_exponent": 0.30165915581653535,
+    "power_law_r2": 0.06212961561469099
+  },
+  "taxonomy_validation": {
+    "total_classified": 333,
+    "tier1_strict_accuracy": 0.38509316770186336,
+    "tier1_sample_size": 161,
+    "tier2_complex_accuracy": 0.39039039039039036,
+    "tier3_complex_clean_accuracy": 0.3939393939393939
+  }
+}
